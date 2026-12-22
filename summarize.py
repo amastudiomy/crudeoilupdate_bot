@@ -66,14 +66,13 @@ def summarize(headline, key):
 
 
 def format_alert(headline, source, link, published, tag, level, bullets, note, window_events):
-    lines = [f"[{tag}] {headline}",
-             f"Source: {source} | {published.astimezone(MYT):%a %d %b %I:%M %p} MYT",
-             link]
-    lines += [f"• {b}" for b in bullets] or ["• Headline only. Open the link for facts."]
+    # The link and tag are not shown. The link is still saved in alerts_log.csv.
+    lines = [headline,
+             f"Source: {source} | {published.astimezone(MYT):%I:%M %p} MYT",
+             ""]
+    lines += [f"• {b}" for b in bullets] or ["• Headline only."]
     if note:
         lines.append(note)
     lines += ["Scheduled in your window: " + ("; ".join(window_events) or "none listed"),
-              f"Volatility risk: {level.lower()}",
-              "Ask yourself: Is my bias unchanged?",
-              FOOTER]
+              f"Volatility risk: {level.lower()}"]
     return "\n".join(lines)

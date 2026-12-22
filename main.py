@@ -39,7 +39,7 @@ def build_digest(heading, events, queue, problems, now):
             lines += ["", "Released since midnight (check the result):"] + released
         lines += ["", f"Held headlines: {len(items)}"]
         for q in items[:count]:
-            lines += [f"• {q['title']} ({q['source']})", q["link"]]
+            lines.append(f"• {q['title']} ({q['source']})")
         if len(items) > count:
             lines.append(f"Plus {len(items) - count} more in alerts_log.csv")
         if problems:
