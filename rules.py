@@ -1,10 +1,9 @@
-# Lower case only. Keep the quotes and commas.
-
-# Any match here throws the headline away.
+# Words that tune the filter. Lower case only. Keep the quotes and commas.
 BLOCK = [
     "oil prices", "price target", "forecast", "outlook", "analysis", "opinion", "explained",
     "what it means", "soars", "surge", "surges", "jumps", "rallies", "plunges", "slumps",
     "falls", "drops", "gains", "climbs", "bullish", "bearish", "buy", "sell",
+    "year in review", "surplus expected", "lift crude oil", "lifts crude oil",
     "nifty", "sensex", "stock market", "stock markets", "shares", "futures", "import bill",
 ]
 PLACES = [
@@ -18,7 +17,6 @@ EVENTS = [
     "explosion", "shuts", "shutdown", "halts", "halted", "sanctions", "ceasefire",
     "output cut", "force majeure",
 ]
-
 
 # Scheduled events. Oil events count from any country; US events only if USD.
 OIL_EVENTS = ["crude oil inventories", "api weekly", "opec"]
