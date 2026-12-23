@@ -187,10 +187,39 @@
   {
    "title": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries",
    "time": "2026-12-23T23:43:55.305903+08:00"
+  },
+  {
+   "title": "3 LNG Stocks Retail Investors Are Watching After The Strait Of Hormuz Attack",
+   "time": "2026-12-24T04:56:40.101999+08:00"
+  },
+  {
+   "title": "Somalia condemns Houthi attacks on Saudi Arabia, expresses solidarity with Riyadh",
+   "time": "2026-12-24T04:56:40.101999+08:00"
+  },
+  {
+   "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+   "time": "2026-12-24T04:56:40.101999+08:00"
+  },
+  {
+   "title": "Lebanos-linked LNG carrier hit near Strait of Hormuz",
+   "time": "2026-12-24T04:56:40.101999+08:00"
   }
  ],
- "queue": [],
- "day": "2026-12-23",
+ "queue": [
+  {
+   "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+   "source": "gCaptain",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaURUNkVuOHlIX1puU21iQUsyMUIyNEtqbFVkLVd1OWl5RUxJdGY4N1ZRenBHZGtmTm1XdDRvSDQyNWVxbEZiVzFwZXZFcWMwZzk1MGhmalJjYjZJRVFTV3BtVlU2VTFib1BfbGtvTFdZMHlMXzJQajRXX1UwdXNTbW10QW9IZDdfekVHVUF3S00yb1RXbHp1dUdB?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Lebanos-linked LNG carrier hit near Strait of Hormuz",
+   "source": "Crisis Monitor",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTzhGcVM1Q0p4RVByZFY3SDdMT1JaT0dYLUQ2dEJyVmUxZGJKdEh3Zk9tWGNZRHhhODE2a09PcTlQRjhMOFpZVGtPbkNsTnNpem5OdmxxZXdTOFN4ZHBlMXJKODdoR1R5WkMxdktpcE5xNkJMSE1ETFpwenpoOG5ZLVYyY0tUZ0tDalVzV19IS0RUd1NBR2dz?oc=5",
+   "level": "HIGH"
+  }
+ ],
+ "day": "2026-12-24",
  "sent": 2,
  "errors": {},
  "morning": "2026-12-23",
