@@ -1,10 +1,6 @@
 {
  "seen": [
   {
-   "title": "Global oil surplus expected for 2027 as US gas prices hit record lows since start of Iran war",
-   "time": "2026-12-23T09:43:08.551700+08:00"
-  },
-  {
    "title": "Saudi Arabia Jazan port hit as U.S. approves $12 billion missile warning sale",
    "time": "2026-12-23T15:56:22.044145+08:00"
   },
@@ -227,6 +223,18 @@
   {
    "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
    "time": "2026-12-25T08:55:04.631728+08:00"
+  },
+  {
+   "title": "\"Crumbling IRGC leadership is lying\": US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+   "time": "2026-12-25T15:37:52.100696+08:00"
+  },
+  {
+   "title": "Iran says it is closing Strait of Hormuz and accuses US and Israel of violating ceasefire deal.",
+   "time": "2026-12-25T15:37:52.100696+08:00"
+  },
+  {
+   "title": "Red Sea tensions, attempted attack on Mecca threaten regional stability: MEA",
+   "time": "2026-12-25T15:37:52.100696+08:00"
   }
  ],
  "queue": [
@@ -240,6 +248,24 @@
    "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
    "source": "The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY0h6ZUp0UWRJSGE2VW1nU1FmVy1HRXFvNzNIYmpWd3FKTDNrbWZMbXBhaHFpZFdOQ1IwdUpObjVtcGtDaWhwLU9Yc0RlS0tzXzVLWlJ5eS0tbTlW?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "\"Crumbling IRGC leadership is lying\": US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+   "source": "Big News Network.com",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTHZpUjdyV3k2cmlJWEp3SGxDVjJMeEJRelQyUXBINlN6cnN4Yk00azREejhkN3ZiLUZiOTJ1NlRDam5ESjdVVEg2aGFTcVF1X0hBODF1eEJ0SHUtNC1iWnJYdHlOU0d2WVlOdjhkREhlRF9OWDV6NUEwdlR1Q3lDLXVDR1JoUU5FMTY3VGdjVjVELXFtbW1uLVhIdnNOZ295bTJYdnBQbzFmWmYxMzg5WTVvbno4Y3VXVUZFSURhZmZOVVpPeFM2cFlsS09kQ1lOV0x1VlA0bG1LV0dud2VQV3N5amZIV3EyUFQ3QkVNVjI1QQ?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iran says it is closing Strait of Hormuz and accuses US and Israel of violating ceasefire deal.",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ1cwR2Q1M1JzTTdqclRmRXpWQ1RXanZVQXo5ZDlZMkVJNmVGV1dJbTNmcjMxU1A4UEFPVnZJUlFleGtlX2U1RV9uY0dLWjZjcWdfQjdSVVBpUWl1OTVMQ0dwSU9RcGFGTmx5LWJiZ0RfQUxXSzlvc2l1LVBiOU1acDVpVmpNSHhiVTJ4b0kzVnRJdERmSWppNjFwdU0zLS1maUFxRkhfcUprVDlXYVdyUmFmZEI4V3NoZTFFb0RNci1OV2JCRm9jYnpWbnZ2Wm9fbHhIeGlZM2x5dlVleGlTYzBwUTgzbXBMWGZr?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Red Sea tensions, attempted attack on Mecca threaten regional stability: MEA",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWlTclBhb2VhMl9ab1Vxdzk1bHNJUDVMbDc0aUlhOEs3UUZFVGdQM3pPXzFudU85ZVV4WGRFcDFReTlkUG1ueHhRZjdodEYyMlVOOHBPVXQwM3dLTVMtMV9WOEd1U2tQXzRTRGowcXRMRXVLOWszeXBMWjNTWDUtQzZmdnp5MVp1SWZ4Zm54cW9VYV9MbmY4Z2pGNWprT2Nkd1E?oc=5",
    "level": "HIGH"
   }
  ],
