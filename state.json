@@ -1,18 +1,6 @@
 {
  "seen": [
   {
-   "title": "Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy",
-   "time": "2026-12-25T04:43:56.296877+08:00"
-  },
-  {
-   "title": "Tanker reports attack off Oman during Strait of Hormuz transit",
-   "time": "2026-12-25T04:43:56.296877+08:00"
-  },
-  {
-   "title": "Tanker with 13 Indian crew targeted near Strait of Hormuz, 2 Indian sailors missing; India condemns strike, says 'these attacks must end' - News24 India",
-   "time": "2026-12-25T04:43:56.296877+08:00"
-  },
-  {
    "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
    "time": "2026-12-25T08:55:04.631728+08:00"
   },
@@ -255,6 +243,10 @@
   {
    "title": "Petroecuador Halts Output at Key Refinery After El Ni\u00f1o Floods",
    "time": "2026-12-27T02:33:27.219192+08:00"
+  },
+  {
+   "title": "What happens if Iran closes the Strait of Hormuz?",
+   "time": "2026-12-27T06:23:49.927222+08:00"
   }
  ],
  "queue": [
@@ -286,6 +278,12 @@
    "title": "Petroecuador Halts Output at Key Refinery After El Ni\u00f1o Floods",
    "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVhnRmd3TDRkeDNWYzRwVFEzbGpsSFdZejF5MnVYaXVqNXV6cElKNEpVZXcxZFNfNHM5bGlTX1pRUzQyZE5JUnlyLVNQdWd1cDNyVVZoRGNrQWNEOUZEdmdHZGF4a2lIaHZqRjFBSExCeFIzcHRQbmg2N0JlNlNtUmJvM3RZbDlxeUJQQlljeFk1b2ZCS1JyRUF0c19GTFUtalRLalVnc1JQemRVVWllMzRhcw?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "What happens if Iran closes the Strait of Hormuz?",
+   "source": "Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mMDZFaUlmZ2YzWVJwSmtIOHBOOWJWdUNNc0cyblVFZ3VjTUNsbU1uUDctWVB4VmFnb3d0dFJjMjAyS0xxTUlYWC01dTc5b1JFOGtIaUhSalE1WTBzQVlqS1h2cm15c1FhNko1eGtyS2hheXkxQWpvOQ?oc=5",
    "level": "HIGH"
   }
  ],
