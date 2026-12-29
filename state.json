@@ -1,22 +1,6 @@
 {
  "seen": [
   {
-   "title": "Valero Shuts Texas Refinery After Explosion Rocks Diesel Unit, Sources Say",
-   "time": "2026-12-28T04:13:28.982087+08:00"
-  },
-  {
-   "title": "Hormuz Crisis Toll Hits 32 Seafarers as Oil Spills Spread Near Oman",
-   "time": "2026-12-28T04:13:28.982087+08:00"
-  },
-  {
-   "title": "Hormuz Attacks Set New Record",
-   "time": "2026-12-28T04:13:28.982087+08:00"
-  },
-  {
-   "title": "Tankers under attack, Iraq on alert: Baghdad moves to protect its oil lifeline",
-   "time": "2026-12-28T04:13:28.982087+08:00"
-  },
-  {
    "title": "251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz",
    "time": "2026-12-28T08:03:31.191028+08:00"
   },
@@ -211,6 +195,46 @@
   {
    "title": "India says sailor killed in drone attack on ship in Hormuz",
    "time": "2026-12-30T00:39:08.813276+08:00"
+  },
+  {
+   "title": "Renewed US strikes on Iran remain on the table as Gulf fears grow",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Donald Trump warns Iran as tanker attacks raise tensions",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Iran Claims Three Tankers Hit Naval Mines in Strait of Hormuz: how 21 outlets framed it",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Three oil tankers hit mines, Qatari LNG carrier damaged, and Iran seizes two fuel-smuggling vessels",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Iran-Linked Attacks Strike Seven Vessels Across Key Gulf Shipping Routes",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Iran Intensifies Ship Attacks Across Persian Gulf in December",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Trump Claims U.S. Control over Hormuz Amid Spate of Tanker Attacks",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Hormuz drone strikes keep Brent crude above $90 near year-end",
+   "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise",
+   "time": "2026-12-30T06:29:30.805982+08:00"
   }
  ],
  "queue": [
@@ -266,6 +290,66 @@
    "title": "India says sailor killed in drone attack on ship in Hormuz",
    "source": "Business Recorder",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nRVZLdVdaU2xjalc5VHRvb0FNNmszdVJJY25CTUdONXlGLUl6X05kdVQ1d2swb3VqUlB5Q0FqemhnaHNpUTB6UEpVbFFQWDZycllodXVn0gFWQVVfeXFMT2dFVkt1V1pTbGNqVzlUdG9vQU02azN1UkljbkJNR041eUYtSXpfTmR1VDV3azBvdWpSUHlDQWp6aGdoc2lRMHpQSlVsUVBYNnJyWWh1dWc?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Renewed US strikes on Iran remain on the table as Gulf fears grow",
+   "source": "Israel Hayom",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajJtdTRkZ1Q2VjVPdjNCWFFoX29iU3Z4cW41N0MyZlVka19WVDh6a2xyck9fSWRMb1R3dkxYZm9JN2xJSFJNRTlVTDl3bkVMaUxiSFVGbVU0b1RLaVZ1aTVPZ2JMOHRlT3Q1cXRaVkg1T25pcTdDV0lrdVMyNHNHSk9xYS1rOEtIcTluRFFRZ2tLY2Y3WjV6dkxBTDlxY2xfcUZibU5za1c?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+   "source": "Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRUmVnUzl6djNjWnk3SnRDSVJsbDI1S0dLQXVxckhtakkwaVo4ampsOGl5WVNtcEc1Rk8wRFJMNWtxWWI4X0RDOVFCRm1mcEdiLTNva1ZtTldBQjExQ18xQ19rNTJ3N3NTZHU2RmNMMGpVWXg1eVE?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Donald Trump warns Iran as tanker attacks raise tensions",
+   "source": "Wonderwall",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTGh4eWdoNU0zVU5IQW1ORTkyYkNybVAyYjlycFpwdWJhSUxSZ0Z4UkNVX0s3Y216UVJTTzVETjFvWjdmdGNtX3dKdlF3NU9hQ2lMcVhLWmxLak1VY0toNzROLW1yaVlaNWVtejRWaElLV0ZaRUVzSTlzNXdXa19BUVNVQ2dDR1BiVDZCQzhFSkZyVlRpeWJBblg3SnM?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iran Claims Three Tankers Hit Naval Mines in Strait of Hormuz: how 21 outlets framed it",
+   "source": "NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSU96MGhpMmtXdXB1R0dHc2d5eWNtdGd0aVZ1dncySk5FT2lBWE9reDN5dWVVbDRNdzl1ZlpmOXVvRU43clAtb1ZlRWpUWk5VRFdnR1Z0M1JKQkxBQ2J0cW55LXdudzRuUFNKeUE0MGlLb1otV0NWRHNwVXVERXZSWW5ER01xY2ZXMzFRY28wN2VCTUhUbF9rajFkT1pWTnk2Q1o1ZVZ1NG5zZTFpZ212TXkybFFRdUNrQmw0SjZsYXNfUUs4OEFLVDZVQ0J3WEoy?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Three oil tankers hit mines, Qatari LNG carrier damaged, and Iran seizes two fuel-smuggling vessels",
+   "source": "Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcE1Fb1NnYkl4WTF5enBwbzhKLU51d19UQWU2Z005OS1STFZjWkJGY2p1VkZYeFpZbjFDaW5wbVVna1EtSGNJenE0d3doa1BMOEk2Q1d4dmdjUm85MmxBY1BpOGFjRUtQS1ZBS0xEWGY3eWUxY2tQQS00UlNzb1c4VFdpWm1rRFQ3VF9hNkhZel9UV3M1ZVJzRm95VHZnaGM?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iran-Linked Attacks Strike Seven Vessels Across Key Gulf Shipping Routes",
+   "source": "gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSGpSbDBEbENuOU12MTRJbWpqTnlLMnA3V3Y0WUdFQ3Z2NHlERndJaDk3VHdjRUV4dWJaUzQ2WDMxRTQ4STkxUFV2ZFRra0syd0ZIS3c1Z3lzRWV0MkpRTHJvbVVNa1JNdEhpdEsxTDVlb1htbW1waTN5TmdROW9KN0g0VDNOUW1qd1Q3cEFEV3g0aEwz?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iran Intensifies Ship Attacks Across Persian Gulf in December",
+   "source": "Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBibTU1SHF4WmNENnMyOG9hdTVJOE9lZWFseGxmUUxSRkF2YWVkUC1JVHEzTmxDVjVNWXc2LUlfdHppVzNXaWZBZHBVZUFRZjB1Mk5jdUhTZjROODJkNlhhSnJuRUNrdTNo?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Trump Claims U.S. Control over Hormuz Amid Spate of Tanker Attacks",
+   "source": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2E2T2FTNmhvclR5Z3YwZ25JaHl2aTBzdXRlN3pBV2RTc3hjQ29oUm14N0lnSkU4a1BVS2tzN3Q2TTNGY2lMUGM5eXcxbTc5YTJUMHd5SjZxVDJhUUNKZHdYSjVMRmx6RlRia2RzUDN3RU5YS1VJdVVPWWhFeHpDNG1aQU1RMmtpZFlKMWFlRklSQQ?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Hormuz drone strikes keep Brent crude above $90 near year-end",
+   "source": "Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQkEyNEdSMWh6VDZteTNidU9MdkdXcWdNRzdCdlpxaklUQkxoWEhXbFRXS1MzcUhGdVNDU25LTHdwbklUb0YyZnVtOWx3RkVKVlZhSGdhTmIwSzZXREY4TXpvMGdQSjN3Q3VyWVdGdUQ2bVpmUEN5eWhwTUxFYVFEX2d0dkg3ZmlObC1EUGw5Wlg2dw?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise",
+   "source": "BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80cWtUM1M3SUN6WWRRcEtuVFkxenBBbUpyWkRTdW9wbHN1VmFJN2ZHcjFsNzFUaG9MMXUyUUJ0MzVkbjZXd003R1ZMQzRtUGx6dll0ZW95YUtQbFhOUVM0aVo0MUI0MUUzRllBYzhrMkg0ZzhxT1h3?oc=5",
    "level": "HIGH"
   }
  ],
