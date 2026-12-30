@@ -1,34 +1,6 @@
 {
  "seen": [
   {
-   "title": "251 maritime incidents: JMIC warns of more attacks on tankers in Strait of Hormuz",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
-   "title": "Houthis claim attacks on Saudi power facilities as coalition vows response",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
-   "title": "Unknown projectile strikes tanker in Strait of Hormuz near Oman \u2014 Anadolu",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
-   "title": "Strait of Hormuz threat remains 'severe' as 16 vessels hit since Dec 1; maritime incidents total 251",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
-   "title": "Yearender: Iran through 2026 -- weathering war and sanctions",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
-   "title": "UK confirms renewed ship attacks in Strait of Hormuz",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
-   "title": "Strait of Hormuz: Why are vessels under attack as commercial traffic remains low?",
-   "time": "2026-12-28T08:03:31.191028+08:00"
-  },
-  {
    "title": "Saudi-Led Coalition Strikes Four Ships Accused of Supplying Houthis",
    "time": "2026-12-28T14:08:40.856871+08:00"
   },
@@ -235,6 +207,22 @@
   {
    "title": "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise",
    "time": "2026-12-30T06:29:30.805982+08:00"
+  },
+  {
+   "title": "Somalia condemns Houthi attacks on Saudi Arabia, expresses solidarity with Riyadh",
+   "time": "2026-12-30T10:58:42.682803+08:00"
+  },
+  {
+   "title": "Houthis raise stakes with Saudi energy strikes, threaten seven Red Sea ports",
+   "time": "2026-12-30T10:58:42.682803+08:00"
+  },
+  {
+   "title": "Yemen\u2019s Houthis say they attacked energy facilities across Saudi Arabia",
+   "time": "2026-12-30T10:58:42.682803+08:00"
+  },
+  {
+   "title": "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37",
+   "time": "2026-12-30T10:58:42.682803+08:00"
   }
  ],
  "queue": [
@@ -350,6 +338,30 @@
    "title": "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise",
    "source": "BeritaJejaring.co.id",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80cWtUM1M3SUN6WWRRcEtuVFkxenBBbUpyWkRTdW9wbHN1VmFJN2ZHcjFsNzFUaG9MMXUyUUJ0MzVkbjZXd003R1ZMQzRtUGx6dll0ZW95YUtQbFhOUVM0aVo0MUI0MUUzRllBYzhrMkg0ZzhxT1h3?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Somalia condemns Houthi attacks on Saudi Arabia, expresses solidarity with Riyadh",
+   "source": "Hiiraan Online",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLXJrMjlnNjRvQW1KWllVRGhfX3h1b2JYYTJ4ei1EM0pnaXJGOFFKZk9EVEZIWk1iamxIeEJjN0RiTDN0b19QdERXVnY4NXdWZWUyN3BvbUdKTERxQ0o5NEVrV044ZlY4TTVrcVIyX2Z3b2wyMFRKbW1LZnp2Nm5hOHRTdWgyMzJ3dk9JeWx4c25GQU8yRk41WXBYWnRFUDhTVTVUR2hoRWRuRFU1NDBaVDM1b21JclBmZWxRS0dseHRSTGlGMmtiQ2ZrTkdkOEJz?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Houthis raise stakes with Saudi energy strikes, threaten seven Red Sea ports",
+   "source": "The News Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVtM1oyMGJOeWFHYzVkMlFRTkdoS0l3bkk0WDJJT1VBNW13anJXeFJoVzQ5QUNzU0RxbFlpd1k1d292alVZM3RHYUVVTlRHVkNEWFdiYnBuY1JlWXBMWUpFb2ROTEtmd3JfUVIwQXpqR25ZdDhoT01VMmxGbGtfZU1PcUxkQ3VTN2JiRDRnVTgwV3JxMXJhdzFFaEZWT0FRNnNZUGx1SFhHWkVYVGszcHp3?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Yemen\u2019s Houthis say they attacked energy facilities across Saudi Arabia",
+   "source": "SRN News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDF4NzN3RHU1NVBOWU5yY0I5b0VPbmlXNzM0MkZnOUk1WjJUVndhSDI0QjdoQVRYNHBqWjg3LWEtdXhEaU1HaGM5cE5pLUpkRmUtNWpPZi1LMGRpTVpMSUNGeFZ2TDRYTGZVbHBoT2ZVY1VhOTUyalhXNDBDQTF6ZzhWZlc1Q0NOR2oxalhLall3QnBYOGc?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Houthis call for evacuation of all Saudi Red Sea ports after strike said to kill 37",
+   "source": "The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS25raE5BemlJcTY3RkllZU9JX1p2OVpUUnJnM1ZON1ZWa2dxdC0yZ2xWNXhSaTZaWHIxcTBwdm5XS2lld3ZWWmtqczhvRW1fYTVETkRGa042dUo2ZUdvT0VweVpFOWNPY2RzSWZoZjQ1eFBCdTRLZkRQejVDaWJJSEg2MzBWRENGSDdldlZYaHJ5cUFHYmNFQUkyTUc3UkZtNHVKVmI2c19NZnNueEdPclU4VVI1T09UaGhRY1VpZi1SSEZ1c2hvTg?oc=5",
    "level": "HIGH"
   }
  ],
