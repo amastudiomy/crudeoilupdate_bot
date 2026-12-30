@@ -1,54 +1,6 @@
 {
  "seen": [
   {
-   "title": "Four oil tankers catch fire after hitting naval mines in Strait of Hormuz: Iran",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Iran \u2014 Tehran demands the lifting of the naval blockade before negotiating with Washington",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "How Strait of Hormuz Tanker Attacks Lifted Occidental Petroleum (NYSE:OXY) on the S&P 500",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Missiles hit Aden airport as Saudi-led coalition intercepts missile headed for Yanbu",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Attack Risks Rise for Tankers as Iran Vows to Block More Hormuz Routes",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Iran Crude Exports Nearly Halt Under U.S. Blockade - News and Statistics",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Saudi Crude Oil Exports Hit Five-Month High in August, Data Shows",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "IRAN IN CONTROL: Iran Says Strait of Hormuz Will Remain Closed Until Conditions Are Met",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
-   "title": "Iran reports explosion of 2 oil tankers north of Oman\u2019s Khasab",
-   "time": "2026-12-29T00:58:59.678217+08:00"
-  },
-  {
    "title": "Houthi Media says 10-plus killed in reported Saudi strike on Yemen's Red sea port of Mocha; Riyadh silent so far",
    "time": "2026-12-29T09:01:59.137950+08:00"
   },
@@ -251,10 +203,79 @@
   {
    "title": "IRGC says two tankers catch fire after blasts near Strait of Hormuz",
    "time": "2026-12-30T18:35:26.554795+08:00"
+  },
+  {
+   "title": "Iran Effectively Closed the Strait of Hormuz. Wall Street Warned of $200 Oil. Brent Crude Is Trading Below $90",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "Tanker set on fire in drone strike at Saudi oil refinery",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "Network of Gulf oil transfers shifts to evade Iran attacks",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "Iranian Army Navy: Fire breaks out on another violating oil tanker east of Strait of Hormuz",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "Oil tankers attacked in Strait of Hormuz and south of Iraq\u2019s Al Faw",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "A tanker hit near a Saudi refinery. Tensions are rising in the Red Sea",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "How a Houthi Blockade in the Red Sea Tightens Iran\u2019s Grip on Global Energy Supplies",
+   "time": "2026-12-31T02:01:32.663390+08:00"
+  },
+  {
+   "title": "Houthis claim strikes on Saudi energy sites as coalition hits missile and drone workshops",
+   "time": "2026-12-31T02:01:32.663390+08:00"
   }
  ],
- "queue": [],
- "day": "2026-12-30",
+ "queue": [
+  {
+   "title": "Network of Gulf oil transfers shifts to evade Iran attacks",
+   "source": "Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfamV4bmJ1VlJhaVQxY1g4dG9uYU1DQVhrNzVYOERsUWg4R1hjX0lwVVZTZU5wRklHbzFhcHNyRm1HajJUQ3JRSnZtNklxSmIySXQ2ZVY0dm5Lb1otR2pFU3B1ek1INVJy?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iranian Army Navy: Fire breaks out on another violating oil tanker east of Strait of Hormuz",
+   "source": "\u0648\u0643\u0627\u0644\u0629 \u0633\u0628\u0623",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uc1hFNFZTVFhPMk43X3h6SkRIbzZzWUs3Q2Mta1NpT1ZIYjBFM3hZNWpSZ2RVejF2OF9yZHZuOU1zRll1Z1ZrY202ejNsWXVuUFJFQml1cE8?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Oil tankers attacked in Strait of Hormuz and south of Iraq\u2019s Al Faw",
+   "source": "Qatar Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcmhPa0lheUNSb1ZTYVhkd0o3U2lsRGJOX1BqeXRpTTE5aEpaRkJMZEdmV2JCSDlFeEhvZE9HX0lyUWRhX1RxaHZzQU02bzRxSGRkOUNmblhBc0tZMVlDcVJuTHdmRnNuR3A3MnJOdTZXcHk5TjBhVEJRRG9qb2NWX2pRY0d5Smp5dmFwemNxUTR4Nk9sei1BSGtMcTEwcFFJUGJlOGtaXzNfWnZ0eGhWc0xLUE9nd28z0gG-AUFVX3lxTFBJTzRkY2xFeG9iMHhFaEtzZ3pvMThLcTdQbHdHSGRrcFFNRU4teGFHLVBlQ1lPVjNLbVBtMkRZNkRKSVREMWhYVVpGS3dDZHd4V3h1ZlpHeWxRQ1RfMHROVjJsMnE4YkI4Xy1Wb1hLdDl5cVlNSjNmTjhjNk9yMk12ckJhRkp0c0RCbWZFYU5xQzBIMG5VckNBSEx3SWdacVRVc3JVY3A4T3BHdFpMYzBSeHVJWTZaNnVQUHhZcmc?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "A tanker hit near a Saudi refinery. Tensions are rising in the Red Sea",
+   "source": "Defence24.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkxxV2picm5lYWU0d3hxOGN5cXA4WG9YTk5pT3hGdXVaS2xRbUw4dVA4ZHUyaFNnMERCTV9CQ25lRVdQTWl5Qmc3T0hESXJiMVNCejU4YndmVGZocFZ2cW1CTUNaaU9VOVlHNHI3d0FTV1BRQy1PTHpRUlU2cWs4ZXh4QWMxYllZMUtocy1kWV9JV2YySjlrdmhHZ1hCUHp0bWxIWnRR?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "How a Houthi Blockade in the Red Sea Tightens Iran\u2019s Grip on Global Energy Supplies",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJndXMtbHRQb1Q1YnhKMk1vdGtSUG5GWGdDZHRMOUFwbVVDM3V0OHVCTzVhemt2clNmZFFTUjRKa05kdFNLYUNrTU9fQ1dHQnpCLWJ5YzFqazJESlhBOGtCU1F0MlVaVHBzbG5Bcmx3b1ZNS0E3X2pkNTF5TXVIUC1KMVJqNUNHZThmNF83T05jUHN5QzFlMmU1SzBpMkJQVWdUSFJlbGNXUVgxdGJ3cFN1dw?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Houthis claim strikes on Saudi energy sites as coalition hits missile and drone workshops",
+   "source": "Il Politico Web",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUxBX1JTenVtU2NZSDFrQmtqd3A0V3ZpOHk1RXhjZEszeVpQRk9kMEtRc2xkcXRDbGxCMDN4UG5ZLWwxejNsWDBfYnhxdVZmX29mOHBWSXBkcDV2Z2tCenNjUWczOWo0SVpEb1hNWWYtUzg2YVZVR0s2d0VZdEFNd0JGejBuNGxMN2RtTDRBT00?oc=5",
+   "level": "HIGH"
+  }
+ ],
+ "day": "2026-12-31",
  "sent": 2,
  "errors": {
   "AI": "2026-12-30"
