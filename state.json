@@ -1,46 +1,6 @@
 {
  "seen": [
   {
-   "title": "Renewed US strikes on Iran remain on the table as Gulf fears grow",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Donald Trump warns Iran as tanker attacks raise tensions",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Iran Claims Three Tankers Hit Naval Mines in Strait of Hormuz: how 21 outlets framed it",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Three oil tankers hit mines, Qatari LNG carrier damaged, and Iran seizes two fuel-smuggling vessels",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Iran-Linked Attacks Strike Seven Vessels Across Key Gulf Shipping Routes",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Iran Intensifies Ship Attacks Across Persian Gulf in December",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Trump Claims U.S. Control over Hormuz Amid Spate of Tanker Attacks",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Hormuz drone strikes keep Brent crude above $90 near year-end",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
-   "title": "Iran Strikes Kill Sailors as Hormuz Shipping Attacks Rise",
-   "time": "2026-12-30T06:29:30.805982+08:00"
-  },
-  {
    "title": "Somalia condemns Houthi attacks on Saudi Arabia, expresses solidarity with Riyadh",
    "time": "2026-12-30T10:58:42.682803+08:00"
   },
@@ -199,6 +159,18 @@
   {
    "title": "Iran War Spreads to Red Sea and Caspian, Gulf Quiet as US Forgoes Strikes",
    "time": "2027-01-01T03:25:56.076376+08:00"
+  },
+  {
+   "title": "Two Indian seafarers missing after tanker attack in Strait of Hormuz",
+   "time": "2027-01-01T08:55:32.731071+08:00"
+  },
+  {
+   "title": "Houthi cruise missile, 2 drones and bomb boat intercepted: Saudi-led coalition",
+   "time": "2027-01-01T08:55:32.731071+08:00"
+  },
+  {
+   "title": "Iran reaffirms commitment to diplomacy as US weighs new strikes",
+   "time": "2027-01-01T08:55:32.731071+08:00"
   }
  ],
  "queue": [
@@ -236,6 +208,24 @@
    "title": "Iran War Spreads to Red Sea and Caspian, Gulf Quiet as US Forgoes Strikes",
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWtVOFBSWVhzVG5kSEI5SVlscW9HNHg5QUZsTHQ3V0d5eFlFV1Y0cEFsa0U0d2VqUV9uNGd1VUFkbjZJV0VnY2sxQ3RCUTJaMHBmUXpYbjByWkRna2p4S2tfd1NmN3RQU3ZMOFoyeldsQ2hhU3RuYlBfQ3hxMVRnV0Q0UGh5X0NvM2xidmdpaVZWaGttOUI3ZzFLb1FWRUhfaHozSlVn?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Two Indian seafarers missing after tanker attack in Strait of Hormuz",
+   "source": "Mathrubhumi English",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjFxUXdIQVh0UzFhMzE3Y0RCU2hLcFJmY3ZKbG1GSHI3LXVYZ0tMU3VtRU1iZjJUM0YxaFdOSXAtV01UMEk5QktKcFhvLWk5S1BnbnJQTGIwaXMwUnIwMTY2T1JzallVbTJkUUZiZXI4THpNVzZKb3FJTDR1Zlhvc0tPRlA0WURRWmUyMWRQRWJQVTdpOTNkVWYxZXZzQVJwaTdLZEE1UFlYZktESUFNUUw0ekrSAboBQVVfeXFMTTVuT1h5MHJMLWFHUnY1clFBbDFsc3h4TUs4VnNOVWZ0c3EyUnhXUUJkTllCZlQ3dkItZGlJV3VKVFdDd3BlUGRmbmpOMG1QSjl4WHA4N0tUOUN0NW40M3g3RWptYWpmVUtNLUV6djBTdkt4dlVqY1lrRkJ2MGJxY2k5d3BzanRQNmJsbFR3WmZDWmdTd1dxZjQ5SzkzOE51aFFKcTA4Wklrb2gwQ2h0b1VTVmx1RXA3MzF3?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Houthi cruise missile, 2 drones and bomb boat intercepted: Saudi-led coalition",
+   "source": "Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnd1Wl8zTVh2cW5mdHlzbXBwdzF6alNrVG9qNlNSMFhMTC16ZGhfbVJONWxnZ1h5ZDZYZkk4WkNsWVZDdlRUdTJ4bEd2SVhyU2xmYm9wYmZKOVNqaDRLNkxSbDBiSlY3SGV0cTVjZ2lrTW54TTVScWtJVF8wcnU0SnpRMWNNal9iTUNoRUZseWFGT0g5b0djNFAzX0VSVm4zTXlmb282RVpGemhkWDJPOVZ6NElkb1ZEMThUZlRIcjJQX2t30gHaAUFVX3lxTE1wSGNsYkRERkNidUJXVmR0dkhEWUFoZTJYdU1GYnQ0TlZHbXpjT1cwNDI1OWdyeGxlZDZlX1JkSXpHOXJNMmg1bmk5Vi16eWpCbGV2b3dBQjF5SzM4OFJqdWdxVlhCQk5pbXdCZXl6RG5XVjF3cEtZMmdtOEpoTGdSS0JsWDY3cEV5R0MtNjkyYV9wRzlHMTJ5MU93bzhxOFhhM1N4WVd4ZjJsWnBsclRvNWdCUmVjcGM0VUZRWTBqekFLcWZfZk5VUmp3Y0V1cXlJbFNic1B1NGJR?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Iran reaffirms commitment to diplomacy as US weighs new strikes",
+   "source": "TRT World",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTW5xNzdrY1BvZi1VUEd4ZlhaZFJHSmQ5STU2dVRmQ25jYmlXNUJDNzBnRHpoVWo5eVBCY1NrREl0clJCOWRGYTl6N0ZDd0RJWU1rUksydjVITlVFeW5nVUZqRUYxX0FNNUdnaDY5ZVRwUmcxZExkQjd0WTVKOTAxcWcwRWhRQS1BNFFFVkMwMmtYZWw0MUEyTC1pMmRPTXlaNy1UVGVYNVkyblFJSXAyclBkU0dJQU00UHp5ZG5QT1NLazBwT0RqeEZHVFlYdw?oc=5",
    "level": "HIGH"
   }
  ],
