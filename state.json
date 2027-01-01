@@ -1,42 +1,6 @@
 {
  "seen": [
   {
-   "title": "Iran\u2019s Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "Iran claims tankers hit mines and caught fire near Strait of Hormuz; warns shipping firms",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "Fire Aboard an Oil Tanker in the Strait of Hormuz; Another Vessel Targeted in Iraqi Waters",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "Shafaq News..Tanker hit in Saudi Arabia, Iran reports Hormuz blasts",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "Tanker hit by projectile at Saudi Aramco's Jazan refinery",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "IRGC Reports Explosion of Two Tankers Smuggling Oil through Hormuz Strait",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "Iran War: Ships Hit Around Strait of Hormuz as U.S. Awaits Answer on Talks",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
-   "title": "IRGC says two tankers catch fire after blasts near Strait of Hormuz",
-   "time": "2026-12-30T18:35:26.554795+08:00"
-  },
-  {
    "title": "Iran Effectively Closed the Strait of Hormuz. Wall Street Warned of $200 Oil. Brent Crude Is Trading Below $90",
    "time": "2026-12-31T02:01:32.663390+08:00"
   },
@@ -167,10 +131,59 @@
   {
    "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
    "time": "2027-01-01T16:06:51.866569+08:00"
+  },
+  {
+   "title": "US CENTCOM releases new details on Strait of Hormuz blockade",
+   "time": "2027-01-02T00:39:19.580307+08:00"
+  },
+  {
+   "title": "Iran claims four oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+   "time": "2027-01-02T00:39:19.580307+08:00"
+  },
+  {
+   "title": "More Than 20 US Warships Enforce Naval Blockade on Iran",
+   "time": "2027-01-02T00:39:19.580307+08:00"
+  },
+  {
+   "title": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared",
+   "time": "2027-01-02T00:39:19.580307+08:00"
+  },
+  {
+   "title": "Matter of deep concern: India condemns attack on oil tanker near Strait of Hormuz",
+   "time": "2027-01-02T00:39:19.580307+08:00"
+  },
+  {
+   "title": "World news today: Trump plays down Iran strikes, Red Sea mine alarm",
+   "time": "2027-01-02T00:39:19.580307+08:00"
   }
  ],
- "queue": [],
- "day": "2027-01-01",
+ "queue": [
+  {
+   "title": "More Than 20 US Warships Enforce Naval Blockade on Iran",
+   "source": "\u0635\u062d\u064a\u0641\u0629 \u0633\u0628\u0642 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTdmWlllb3N2TXU5Nl9PeTRSQUZwczlZSlJzaGhETjM3YllMNXNKOFFFeURlMk95WnlfbktTZDdIVXdUUURoY2hnRVo0aF81S2dNdFJxTExvdG9YOHNHYjJ0SUNTcGRLNnZrbWJ0N3VmZ2xydTRiNlctbFMwc0sxU3lQNlMwMUlTc0NN?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared",
+   "source": "NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ00wZDZWRTZra3hkNkNaeXhmUi1WUlYyOVhGUTRZOEU0UkdEd0VsbVgyejBqYTdHZkRYTlVIc1h6b3dtQW9reTN2NlQ4U29UZlNOOGowZ0ZIMzZjazJRSzRUMmc3cC12TGVPcW9zX1NZV2hfMlJhS0pDRE9KeXloRi1CdFdWNHBCNE9RY25wM05YbjdLb1dla09ibHVHMGo4RW9PUWFHSFVRc1Y2dnRQRlByWHM3X3Z3RUM5V05pSl8zSHhhQ0lvRVdhbENiMUh5Tjhz?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "Matter of deep concern: India condemns attack on oil tanker near Strait of Hormuz",
+   "source": "Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzNfcVlXTmdwRzQtcUhROVhsZUpmWnFvRG1zQmdHb2pOX2dmSHp3TTRVMzR2VlBzUEpCal9SSkdvdlc0Nnc2b3RPNFg2dF9EM1BqMV81djUzRHpKdVVJd3RhX1dTRTA3U2FtZjloREdxS2Z3MlFWWWU3NEV2N3I2SzgzMkpTTU9sd0oxNk1MaUwxWUdWcXI5R1YzaWZtODRVQ2VIREdSejh3S1BqLVNtZ0V1OGVyaTV5bXJyUGNiSklJcWtXTEhKTlIyZzjSAdIBQVVfeXFMTXR5ZXhzT0p5aFJiM3dPS3ktdTlSdG1aN1RHRHdJWm1zeUxxV01QN2hDa292X3JvODlkX1BhTmxtd2RodnVnSzlyVG9hbFVNM05hckJOZlFIZWRNR2s1S0duR3ZQVTE3eGsyN3Fib1g5bnQtMEgzWFY4TF9sdUxZeGdqRkZDWHNrTWZWMWVwblNpTG14Z1h1TUFYQnlRRE5HME1Dbjg3Wm1YRTkwckdCMk4zUndDUVE4N3g4SGhHb2RIbjVxYi1ZNUVHTGxYS2hBYkh3?oc=5",
+   "level": "HIGH"
+  },
+  {
+   "title": "World news today: Trump plays down Iran strikes, Red Sea mine alarm",
+   "source": "DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12OC04akRNRlJ6UWVwRFJ5bHAwbnplRHR5Yy1WX2dkYUV6eW55SHNRUVdVYW1NM3Y5Z215dy1mZFR0bXE3WF9TMUdlSzBOVTRaaHZ1bzFJZGFtRzZYbDdFaHRIZHQ3YU9iT3dfcU1BWjdQSjVfeDNoZ2RR?oc=5",
+   "level": "HIGH"
+  }
+ ],
+ "day": "2027-01-02",
  "sent": 2,
  "errors": {
   "AI": "2026-12-30",
